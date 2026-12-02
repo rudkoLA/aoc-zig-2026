@@ -26,17 +26,6 @@ pub fn main(init: std.process.Init) !void {
             'v' => waypoints[5] += 1,
             else => break,
         }
-
-        // if (byte == 'r') {
-        //     found_r = true;
-        //     distance += 6;
-        // }
-
-        // if (num == last_num) distance += 6;
-
-        // distance += num - last_num + if (last_num > num) @as(i64, 6) else @as(i64, 0);
-
-        // last_num = num;
     }
 
     var distance: i64 = 0;
