@@ -1,14 +1,14 @@
 const std = @import("std");
 
 pub fn build(b: *std.Build) void {
-    // $ls root_id 3
-    // ^ needed for zigscient (day2 part2)
+    // $ls root_id 5
+    // ^ needed for zigscient (day4 part2)
     const target = b.standardTargetOptions(.{});
     const optimize = b.standardOptimizeOption(.{});
 
     const check = b.step("check", "Check all days");
 
-    const days: usize = 2;
+    const days: usize = 4;
 
     for (1..days + 1) |day| {
         for (1..3) |part| {
